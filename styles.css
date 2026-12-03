@@ -470,7 +470,7 @@ select {
 }
 
 .books__loading .books__loading--spinner {
-  display: block important;
+  display: block !important;
 }
 
 .fa-spinner {
