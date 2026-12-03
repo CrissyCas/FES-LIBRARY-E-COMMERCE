@@ -35,7 +35,7 @@ function renderBooks(filter) {
 
 function ratingsHTML(rating) {
   let ratingHTML = "";
-  for (let i = 0; i < MAth.floor(rating); ++i) {
+  for (let i = 0; i < Math.floor(rating); ++i) {
     ratingHTML += '<i class="fas fa-star"></i>\n';
   }
   if (!Number.isInteger(rating)) {
